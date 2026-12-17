@@ -17,7 +17,14 @@ set outdir sweep_out
 file mkdir $outdir
 
 # pontos: {bits_de_endereco largura}.  4 -> 16 palavras ... 14 -> 16384 palavras
-set pontos  { {4 8} {6 8} {8 8} {10 8} {12 8} {14 8} }
+set pontos {
+    {4 8}  {4 16}  {4 32}
+    {6 8}  {6 16}  {6 32}
+    {8 8}  {8 16}  {8 32}
+    {10 8} {10 16} {10 32}
+    {12 8} {12 16} {12 32}
+    {14 8} {14 16} {14 32}
+}
 # estilos: blk = Block RAM, dst = distribuida, aut = Vivado decide
 set estilos { blk dst aut }
 

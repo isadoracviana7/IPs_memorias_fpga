@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Nov  6 04:55:48 2026
+# Process ID         : 3464
+# Current directory  : C:/Users/isado/Documents/JUNDIA/varredura_ram
+# Command line       : vivado.exe -mode batch -source sweep_ram.tcl -notrace
+# Log file           : C:/Users/isado/Documents/JUNDIA/varredura_ram/vivado.log
+# Journal file       : C:/Users/isado/Documents/JUNDIA/varredura_ram\vivado.jou
+# Running On         : Mercedes_da_Isa
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 5 5500X3D 6-Core Processor           
+# CPU Frequency      : 3000 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34240 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36387 MB
+# Available Virtual  : 15031 MB
+#-----------------------------------------------------------
+source sweep_ram.tcl -notrace
